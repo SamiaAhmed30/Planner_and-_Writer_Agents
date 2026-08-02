@@ -1,0 +1,20 @@
+planning_task:
+  description: >
+    Create a clear and well-organized plan for content about {topic}.
+    Identify the main sections, key points, and the best order to present them.
+    Consider that the current year is {current_year}.
+  expected_output: >
+    A structured content outline with headings and bullet points covering the
+    most important aspects of {topic}.
+  agent: planner
+
+writing_task:
+  description: >
+    Use the provided outline to write a complete, engaging, and well-structured
+    article about {topic}. Expand each section with clear explanations and
+    maintain a logical flow throughout the content.
+  expected_output: >
+    A polished markdown article with headings, subheadings, and detailed
+    explanations. Format the output as markdown without '```'.
+  agent: writer
+
